@@ -1,6 +1,6 @@
 package technology.sola.swing;
 
-import technology.sola.engine.game.GameSola;
+import technology.sola.game.GameSola;
 import technology.sola.engine.platform.swing.SwingSolaPlatform;
 import technology.sola.engine.platform.swing.SwingSolaPlatformConfig;
 import technology.sola.logging.JavaSolaLoggerFactory;

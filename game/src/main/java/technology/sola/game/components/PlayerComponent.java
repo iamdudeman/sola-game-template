@@ -1,4 +1,4 @@
-package technology.sola.engine.game.components;
+package technology.sola.game.components;
 
 import org.jspecify.annotations.NullMarked;
 import technology.sola.ecs.Component;

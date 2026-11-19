@@ -1,4 +1,4 @@
-package technology.sola.engine.game.event;
+package technology.sola.game.event;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -9,12 +9,13 @@ import technology.sola.ecs.Entity;
 import technology.sola.engine.assets.AssetHandle;
 import technology.sola.engine.assets.AssetLoader;
 import technology.sola.engine.assets.audio.AudioClip;
-import technology.sola.engine.game.AssetIds;
-import technology.sola.engine.game.EntityNames;
+import technology.sola.game.AssetIds;
+import technology.sola.game.EntityNames;
 import technology.sola.engine.graphics.gui.GuiDocument;
 import technology.sola.engine.graphics.gui.elements.TextGuiElement;
 import technology.sola.engine.physics.CollisionManifold;
 import technology.sola.engine.physics.event.CollisionEvent;
+import technology.sola.game.event.DuckCollisionEventListener;
 import technology.sola.math.linear.Vector2D;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

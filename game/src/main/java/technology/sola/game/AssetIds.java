@@ -1,4 +1,4 @@
-package technology.sola.engine.game;
+package technology.sola.game;
 
 import org.jspecify.annotations.NullMarked;
 
@@ -8,13 +8,6 @@ public final class AssetIds {
     public static final String QUACK = "quack";
 
     private Audio() {
-    }
-  }
-
-  public static final class Controls {
-    public static final String PLAYER = "player";
-
-    private Controls() {
     }
   }
 

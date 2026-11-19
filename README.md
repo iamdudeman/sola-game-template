@@ -14,7 +14,7 @@ A [Design document template](docs/DesignDocument.md) is provided inspired by the
     * vendor -> your name / company
 * [ ] Update the Android app name in [strings.xml](android/src/main/res/values/strings.xml)
 * [ ] Update project name in [settings.gradle.kts](settings.gradle.kts)
-* [ ] Update SolaConfiguration in [GameSola.java](game/src/main/java/technology/sola/engine/game/GameSola.java)
+* [ ] Update SolaConfiguration in [GameSola.java](game/src/main/java/technology/sola/game/GameSola.java)
 * [ ] Remove `server` project if not needed
     * Remove `server` from [settings.gradle.kts](settings.gradle.kts)
     * Delete [server](server)

@@ -1,9 +1,9 @@
-package technology.sola.engine.game.systems;
+package technology.sola.game.systems;
 
 import org.jspecify.annotations.NullMarked;
 import technology.sola.ecs.EcsSystem;
 import technology.sola.ecs.World;
-import technology.sola.engine.game.components.PlayerComponent;
+import technology.sola.game.components.PlayerComponent;
 import technology.sola.engine.input.Key;
 import technology.sola.engine.input.KeyboardInput;
 import technology.sola.engine.physics.SolaPhysics;

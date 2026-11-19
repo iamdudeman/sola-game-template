@@ -2,7 +2,7 @@ package technology.sola.editor;
 
 import technology.sola.engine.editor.SolaEditor;
 import technology.sola.engine.editor.SolaEditorCustomization;
-import technology.sola.engine.game.GameSola;
+import technology.sola.game.GameSola;
 import technology.sola.logging.JavaSolaLoggerFactory;
 import technology.sola.logging.SolaLogLevel;
 import technology.sola.logging.SolaLogger;

@@ -1,6 +1,6 @@
 package technology.sola.browser;
 
-import technology.sola.engine.game.GameSola;
+import technology.sola.game.GameSola;
 import technology.sola.engine.platform.browser.BrowserSolaPlatform;
 import technology.sola.engine.platform.browser.BrowserSolaPlatformConfig;
 import technology.sola.engine.platform.browser.core.BrowserSolaLoggerFactory;

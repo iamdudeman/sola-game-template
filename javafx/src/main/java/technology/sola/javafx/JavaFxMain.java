@@ -1,6 +1,6 @@
 package technology.sola.javafx;
 
-import technology.sola.engine.game.GameSola;
+import technology.sola.game.GameSola;
 import technology.sola.engine.platform.javafx.JavaFxSolaPlatform;
 import technology.sola.engine.platform.javafx.JavaFxSolaPlatformConfig;
 import technology.sola.logging.JavaSolaLoggerFactory;

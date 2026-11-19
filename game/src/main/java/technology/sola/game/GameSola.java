@@ -1,4 +1,4 @@
-package technology.sola.engine.game;
+package technology.sola.game;
 
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
@@ -11,10 +11,10 @@ import technology.sola.engine.assets.graphics.spritesheet.SpriteSheet;
 import technology.sola.engine.core.Sola;
 import technology.sola.engine.core.SolaConfiguration;
 import technology.sola.engine.core.component.TransformComponent;
-import technology.sola.engine.game.components.PlayerComponent;
-import technology.sola.engine.game.event.DuckCollisionEventListener;
-import technology.sola.engine.game.render.LoadingScreen;
-import technology.sola.engine.game.systems.PlayerSystem;
+import technology.sola.game.components.PlayerComponent;
+import technology.sola.game.event.DuckCollisionEventListener;
+import technology.sola.game.render.LoadingScreen;
+import technology.sola.game.systems.PlayerSystem;
 import technology.sola.engine.graphics.Color;
 import technology.sola.engine.graphics.SolaGraphics;
 import technology.sola.engine.graphics.components.LightComponent;

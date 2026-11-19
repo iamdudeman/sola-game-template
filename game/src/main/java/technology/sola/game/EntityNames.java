@@ -1,4 +1,4 @@
-package technology.sola.engine.game;
+package technology.sola.game;
 
 import org.jspecify.annotations.NullMarked;
 

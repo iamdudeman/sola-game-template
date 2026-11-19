@@ -1,4 +1,4 @@
-package technology.sola.engine.game.render;
+package technology.sola.game.render;
 
 import org.jspecify.annotations.NullMarked;
 import technology.sola.engine.graphics.Color;
