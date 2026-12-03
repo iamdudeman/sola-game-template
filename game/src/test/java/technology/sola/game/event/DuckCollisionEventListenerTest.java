@@ -15,7 +15,6 @@ import technology.sola.engine.graphics.gui.GuiDocument;
 import technology.sola.engine.graphics.gui.elements.TextGuiElement;
 import technology.sola.engine.physics.CollisionManifold;
 import technology.sola.engine.physics.event.CollisionEvent;
-import technology.sola.game.event.DuckCollisionEventListener;
 import technology.sola.math.linear.Vector2D;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

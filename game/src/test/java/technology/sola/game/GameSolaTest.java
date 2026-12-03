@@ -5,7 +5,6 @@ import org.junit.jupiter.api.Test;
 import technology.sola.engine.platform.automation.AutomationTestingSolaPlatform;
 import technology.sola.engine.platform.automation.AutomationTestingSolaPlatformConfig;
 import technology.sola.engine.platform.automation.AutomationTestingSolaPlatformDriver;
-import technology.sola.game.GameSola;
 import technology.sola.logging.JavaSolaLoggerFactory;
 import technology.sola.logging.SolaLogLevel;
 import technology.sola.logging.SolaLogger;
